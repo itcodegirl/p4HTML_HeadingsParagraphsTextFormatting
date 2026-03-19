@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Headings, Paragraphs & Text Formatting — CodeHerWay</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<nav class="chw-nav">
+		<a href="#" class="chw-nav__logo">Code<span>Her</span>Way</a>
+		<span class="chw-nav__tag">HTML Foundations</span>
+	</nav>
+
+	<header class="article-hero">
+		<div class="article-hero__inner">
+			<p class="article-hero__series">Article 4 of 10 — HTML Foundations</p>
+			<h1 class="article-hero__title">Headings, Paragraphs & Text Formatting</h1>
+			<p class="article-hero__subtitle">Text is the backbone of the web. Learn how to structure your content with
+				headings, write paragraphs, and emphasize the words that matter.</p>
+			<div class="article-hero__meta">
+				<span>📖 9 min read</span>
+				<span>🟢 Beginner</span>
+			</div>
+		</div>
+	</header>
+
+	<main class="article-body">
+
+		<nav class="toc">
+			<p class="toc__title">In This Article</p>
+			<ol>
+				<li><a href="#headings">Headings: h1 Through h6</a></li>
+				<li><a href="#heading-hierarchy">Heading Hierarchy Matters</a></li>
+				<li><a href="#paragraphs">Paragraphs & Whitespace</a></li>
+				<li><a href="#formatting">Text Formatting Tags</a></li>
+				<li><a href="#line-breaks">Line Breaks & Horizontal Rules</a></li>
+				<li><a href="#special-chars">Special Characters</a></li>
+				<li><a href="#challenge">Mini Challenge</a></li>
+			</ol>
+		</nav>
+
+		<h2 id="headings">Headings: h1 Through h6</h2>
+
+		<p>HTML gives you six levels of headings, from <code>&lt;h1&gt;</code> (the biggest and most important) to
+			<code>&lt;h6&gt;</code> (the smallest):</p>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>all six heading levels</span>
+			</div>
+			<pre><code><span class="hl-tag">&lt;h1&gt;</span>Heading Level 1<span class="hl-tag">&lt;/h1&gt;</span>
+<span class="hl-tag">&lt;h2&gt;</span>Heading Level 2<span class="hl-tag">&lt;/h2&gt;</span>
+<span class="hl-tag">&lt;h3&gt;</span>Heading Level 3<span class="hl-tag">&lt;/h3&gt;</span>
+<span class="hl-tag">&lt;h4&gt;</span>Heading Level 4<span class="hl-tag">&lt;/h4&gt;</span>
+<span class="hl-tag">&lt;h5&gt;</span>Heading Level 5<span class="hl-tag">&lt;/h5&gt;</span>
+<span class="hl-tag">&lt;h6&gt;</span>Heading Level 6<span class="hl-tag">&lt;/h6&gt;</span></code></pre>
+		</div>
+
+		<div class="output-preview">
+			<p class="output-preview__label">What the browser shows</p>
+			<h1 style="font-size:2rem; margin:0.3rem 0; font-family:serif;">Heading Level 1</h1>
+			<h2 style="font-size:1.5rem; margin:0.3rem 0; font-family:serif;">Heading Level 2</h2>
+			<h3 style="font-size:1.2rem; margin:0.3rem 0; font-family:serif;">Heading Level 3</h3>
+			<h4 style="font-size:1rem; margin:0.3rem 0; font-family:serif;">Heading Level 4</h4>
+			<h5 style="font-size:0.85rem; margin:0.3rem 0; font-family:serif;">Heading Level 5</h5>
+			<h6 style="font-size:0.75rem; margin:0.3rem 0; font-family:serif;">Heading Level 6</h6>
+		</div>
+
+		<p>In practice, you'll mostly use <code>&lt;h1&gt;</code> through <code>&lt;h3&gt;</code>. The deeper levels are
+			there if you need them, but most pages don't go beyond h4.</p>
+
+		<h2 id="heading-hierarchy">Heading Hierarchy Matters</h2>
+
+		<p>Headings aren't just about size — they create a <strong>hierarchy</strong> that tells browsers, screen readers,
+			and search engines how your content is organized. Think of it like an outline:</p>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>good heading structure</span>
+			</div>
+			<pre><code><span class="hl-tag">&lt;h1&gt;</span>My Cooking Blog<span class="hl-tag">&lt;/h1&gt;</span>              <span class="hl-comment">&lt;!-- Main title --&gt;</span>
+
+  <span class="hl-tag">&lt;h2&gt;</span>Breakfast Recipes<span class="hl-tag">&lt;/h2&gt;</span>          <span class="hl-comment">&lt;!-- Section --&gt;</span>
+    <span class="hl-tag">&lt;h3&gt;</span>Fluffy Pancakes<span class="hl-tag">&lt;/h3&gt;</span>          <span class="hl-comment">&lt;!-- Sub-section --&gt;</span>
+    <span class="hl-tag">&lt;h3&gt;</span>Avocado Toast<span class="hl-tag">&lt;/h3&gt;</span>            <span class="hl-comment">&lt;!-- Sub-section --&gt;</span>
+
+  <span class="hl-tag">&lt;h2&gt;</span>Dinner Recipes<span class="hl-tag">&lt;/h2&gt;</span>            <span class="hl-comment">&lt;!-- Section --&gt;</span>
+    <span class="hl-tag">&lt;h3&gt;</span>Pasta Carbonara<span class="hl-tag">&lt;/h3&gt;</span>          <span class="hl-comment">&lt;!-- Sub-section --&gt;</span></code></pre>
+		</div>
+
+		<p>Key rules to follow:</p>
+
+		<ul>
+			<li><strong>Use only one <code>&lt;h1&gt;</code> per page.</strong> It's the main title — the headline of the
+				whole page.</li>
+			<li><strong>Don't skip levels.</strong> Go h1 → h2 → h3, not h1 → h3. (Going back up is fine: h3 → h2.)</li>
+			<li><strong>Don't choose heading levels for size.</strong> If you want an h2-sized heading but it's logically an
+				h3, use h3 and change the size with CSS later.</li>
+		</ul>
+
+		<div class="callout callout--warning">
+			<p>A common beginner mistake: using <code>&lt;h1&gt;</code> everywhere because it's the biggest. This confuses
+				search engines and screen readers. Use headings for structure, not for styling. CSS handles the visual size.</p>
+		</div>
+
+		<h2 id="paragraphs">Paragraphs & Whitespace</h2>
+
+		<p>The <code>&lt;p&gt;</code> tag creates a paragraph. Browsers automatically add space above and below each
+			paragraph.</p>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>paragraphs</span>
+			</div>
+			<pre><code><span class="hl-tag">&lt;p&gt;</span>This is my first paragraph. It can be as long as you want.<span class="hl-tag">&lt;/p&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span>This is a second paragraph. Notice the automatic spacing.<span class="hl-tag">&lt;/p&gt;</span></code></pre>
+		</div>
+
+		<p>Here's something that surprises beginners: <strong>HTML collapses whitespace.</strong> No matter how many spaces
+			or line breaks you put in your code, the browser treats them all as a single space:</p>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>whitespace collapsing</span>
+			</div>
+			<pre><code><span class="hl-comment">&lt;!-- All of these render EXACTLY the same: --&gt;</span>
+
+<span class="hl-tag">&lt;p&gt;</span>Hello    world<span class="hl-tag">&lt;/p&gt;</span>
+
+<span class="hl-tag">&lt;p&gt;</span>Hello
+world<span class="hl-tag">&lt;/p&gt;</span>
+
+<span class="hl-tag">&lt;p&gt;</span>Hello            world<span class="hl-tag">&lt;/p&gt;</span>
+
+<span class="hl-comment">&lt;!-- Browser shows: "Hello world" for ALL of them --&gt;</span></code></pre>
+		</div>
+
+		<p>This is a feature, not a bug. It means you can format your code however you want for readability without worrying
+			about extra spaces showing up on the page.</p>
+
+		<h2 id="formatting">Text Formatting Tags</h2>
+
+		<p>HTML gives you several tags to add meaning and emphasis to text within paragraphs:</p>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>text formatting</span>
+			</div>
+			<pre><code><span class="hl-tag">&lt;p&gt;</span>
+  This word is <span class="hl-tag">&lt;strong&gt;</span>bold and important<span class="hl-tag">&lt;/strong&gt;</span>.
+  This word is <span class="hl-tag">&lt;em&gt;</span>emphasized (italic)<span class="hl-tag">&lt;/em&gt;</span>.
+  This is <span class="hl-tag">&lt;mark&gt;</span>highlighted<span class="hl-tag">&lt;/mark&gt;</span>.
+  This is <span class="hl-tag">&lt;small&gt;</span>smaller text<span class="hl-tag">&lt;/small&gt;</span>.
+  This is <span class="hl-tag">&lt;del&gt;</span>deleted (strikethrough)<span class="hl-tag">&lt;/del&gt;</span>.
+  This is <span class="hl-tag">&lt;sub&gt;</span>subscript<span class="hl-tag">&lt;/sub&gt;</span> and <span class="hl-tag">&lt;sup&gt;</span>superscript<span class="hl-tag">&lt;/sup&gt;</span>.
+<span class="hl-tag">&lt;/p&gt;</span></code></pre>
+		</div>
+
+		<div class="output-preview">
+			<p class="output-preview__label">What the browser shows</p>
+			<p style="font-family:serif; line-height:2;">
+				This word is <strong>bold and important</strong>.
+				This word is <em>emphasized (italic)</em>.
+				This is <mark>highlighted</mark>.
+				This is <small>smaller text</small>.
+				This is <del>deleted (strikethrough)</del>.
+				This is <sub>subscript</sub> and <sup>superscript</sup>.
+			</p>
+		</div>
+
+		<h3>strong vs b, em vs i</h3>
+
+		<p>You might see <code>&lt;b&gt;</code> and <code>&lt;i&gt;</code> used for bold and italic. They <em>look</em> the
+			same, but there's a difference in meaning:</p>
+
+		<ul>
+			<li><code>&lt;strong&gt;</code> = "this text is <strong>important</strong>" (screen readers emphasize it)</li>
+			<li><code>&lt;b&gt;</code> = "make this visually bold" (no extra meaning)</li>
+			<li><code>&lt;em&gt;</code> = "this text has <em>emphasis</em>" (screen readers change tone)</li>
+			<li><code>&lt;i&gt;</code> = "make this visually italic" (no extra meaning)</li>
+		</ul>
+
+		<p>Use <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code> by default. They're better for accessibility and SEO.
+		</p>
+
+		<h2 id="line-breaks">Line Breaks & Horizontal Rules</h2>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>breaks and dividers</span>
+			</div>
+			<pre><code><span class="hl-comment">&lt;!-- Line break — forces text to the next line --&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span>Line one<span class="hl-tag">&lt;br&gt;</span>Line two<span class="hl-tag">&lt;/p&gt;</span>
+
+<span class="hl-comment">&lt;!-- Horizontal rule — a visual divider --&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span>Section one content here.<span class="hl-tag">&lt;/p&gt;</span>
+<span class="hl-tag">&lt;hr&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span>Section two content here.<span class="hl-tag">&lt;/p&gt;</span></code></pre>
+		</div>
+
+		<div class="callout callout--warning">
+			<p>Don't use <code>&lt;br&gt;</code> to create space between paragraphs. That's what separate
+				<code>&lt;p&gt;</code> tags (and CSS margin/padding) are for. Use <code>&lt;br&gt;</code> only when you
+				genuinely need a line break within content — like in an address or a poem.</p>
+		</div>
+
+		<h2 id="special-chars">Special Characters</h2>
+
+		<p>Some characters have special meaning in HTML (like <code>&lt;</code> and <code>&gt;</code>, which the browser
+			reads as tag markers). To display them as text, you use <strong>HTML entities</strong>:</p>
+
+		<div class="code-block">
+			<div class="code-block__header">
+				<div class="code-block__dots"><span></span><span></span><span></span></div>
+				<span>html entities</span>
+			</div>
+			<pre><code><span class="hl-comment">&lt;!-- To show &lt; and &gt; as text --&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span>Use <span class="hl-val">&amp;lt;</span> for &lt; and <span class="hl-val">&amp;gt;</span> for &gt;<span class="hl-tag">&lt;/p&gt;</span>
+
+<span class="hl-comment">&lt;!-- Other common entities --&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span><span class="hl-val">&amp;amp;</span> = &amp;<span class="hl-tag">&lt;/p&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span><span class="hl-val">&amp;copy;</span> = ©<span class="hl-tag">&lt;/p&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span><span class="hl-val">&amp;nbsp;</span> = non-breaking space<span class="hl-tag">&lt;/p&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span><span class="hl-val">&amp;quot;</span> = "<span class="hl-tag">&lt;/p&gt;</span></code></pre>
+		</div>
+
+		<div class="callout callout--tip">
+			<p>You don't need to memorize all HTML entities. Just remember <code>&amp;lt;</code>, <code>&amp;gt;</code>, and
+				<code>&amp;amp;</code> for now. When you need a special character, a quick Google search for "HTML entity
+				[character]" will find it instantly.</p>
+		</div>
+
+		<div class="challenge" id="challenge">
+			<p class="challenge__title">🏆 Mini Challenge</p>
+			<p>Create a "Blog Post" page with the following structure:</p>
+			<ol>
+				<li>An <code>&lt;h1&gt;</code> with the blog title: "Why Every Woman Should Learn to Code"</li>
+				<li>An <code>&lt;h2&gt;</code> for each section: "The Confidence Boost", "Career Opportunities", and "The
+					Community"</li>
+				<li>At least one paragraph under each section using <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code>
+					appropriately</li>
+				<li>A horizontal rule <code>&lt;hr&gt;</code> between the last section and a footer paragraph that says © 2026
+					with the <code>&amp;copy;</code> entity</li>
+			</ol>
+		</div>
+
+		<nav class="article-nav">
+			<a href="03-html-document-structure.html">
+				<p class="article-nav__label">← Previous</p>
+				<p class="article-nav__title">HTML Document Structure</p>
+			</a>
+			<a href="05-links-and-navigation.html">
+				<p class="article-nav__label">Next Article →</p>
+				<p class="article-nav__title">Links & Navigation</p>
+			</a>
+		</nav>
+
+	</main>
+
+	<footer class="chw-footer">
+		<p>Code<span>Her</span>Way — Learn to code. Your way. No gatekeeping.</p>
+	</footer>
+
+</body>
+
+</html>
